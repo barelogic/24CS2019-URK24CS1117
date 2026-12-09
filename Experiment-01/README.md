@@ -24,27 +24,43 @@ Register Number: URK24CS1117
 
 \## Git Operations
 
-1\. Git Configuration
+\[x] Git Configuration
 
-2\. Repository Cloning
+\[x] Repository Cloning
 
-3\. Git Add
+\[x] Git Add
 
-4\. Git Commit
+\[x] Git Commit
 
-5\. Git Push
+\[x] Git Push
 
-6\. Branch Creation
+\[ ] Branch Creation
 
-7\. Pull Request
+\[ ] Pull Request
 
-8\. Merge
+\[ ] Merge
+
+
+
+\## Feature Update
+
+
+
+This content was added using a separate Git branch.
+
+
+
+Branch Name: feature-update
+
+
+
+Purpose: To demonstrate Git branching
+
+
 
 
 
 \## Result
 
 Git operations were successfully performed.
-
-
 
